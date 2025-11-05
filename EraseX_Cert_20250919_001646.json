@@ -1,0 +1,14 @@
+{
+    "toolName": "EraseX v1.0",
+    "driveInfo": {
+        "model": "USB DISK 3.0",
+        "serial": "9704000740C0"
+    },
+    "wipeTimestamp": "2025-09-19T00:16:46.513063",
+    "wipeMethod": "Firmware Level Erase",
+    "preWipeHash_SHA256": "3eb3854cdcc0b684eac9ed352065fe01a70ca40823dee7529c8fef268c2d3912",
+    "postWipeHash_SHA256": "b7f26570c519dcb110030c9a3cee09c881ba3e617a42365938ddd7194e3718f5",
+    "verification": {
+        "status": "Pending blockchain transaction..."
+    }
+}
